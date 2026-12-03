@@ -7,6 +7,7 @@
 ## Translate
 - #1 · [CSS Tips](./translate/css.tips.md)
 - #2 · [Optimizing Javascript](./translate/optimizing-javascript.md)
+- #3 · [永别了，武器](./translate/a-farewell-to-arms.md)
 
 ### Moments
 
