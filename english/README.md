@@ -14,3 +14,4 @@
 
 - [be](./be.md)
 - [th](./th.md)
+- [强调句 Emphatic sentence](./17.md)
