@@ -12,6 +12,9 @@
 
 ## Vocabulary book
 
-- [be](./be.md)
-- [th](./th.md)
-- [强调句 Emphatic sentence](./17.md)
+- [be](./2/be.md)
+- [th](./2/th.md)
+- [do](./2/do.md)
+- [Person](./2/person.md)
+- [情态动词 Modal Verbs](./2/modal-verbs.md)
+- [强调句 Emphatic sentence](./2/emphatic.md)
