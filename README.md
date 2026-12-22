@@ -29,6 +29,9 @@
 - moment #16 · [Peter Dinklage](./moments/16.md)
 - moment #17 · [Self](./moments/17.md)
 - moment #18 · [骑行](./moments/18.md)
+- moment #19 · [.](./moments/19.md)
+- moment #20 · [走走](./moments/20.md)
+
 
 ### Baseball
 
